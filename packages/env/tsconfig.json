@@ -1,0 +1,3 @@
+{
+  "extends": "@askflow/config/tsconfig.base.json"
+}
